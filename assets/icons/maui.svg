@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">.NET MAUI</title>
+  <rect width="48" height="48" rx="12" fill="#512FD4" />
+  <text
+    x="24"
+    y="27"
+    fill="#F4F1FD"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="14"
+    font-weight="700"
+    text-anchor="middle"
+  >MAUI</text>
+</svg>
