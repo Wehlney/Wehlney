@@ -16,7 +16,6 @@
 
 <p>
   Most of my repositories are private projects, experiments, or things I made for fun.
-  I also have about two years of practical web-development experience from working on production Angular, TypeScript applications.
 </p>
 
 <br clear="right" />
